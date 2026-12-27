@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>김종태 | Salesforce CRM &amp; ERP 전문가 이력서</title>
+  <meta
+    name="description"
+    content="26년 경력 IT 프로젝트 PM 및 Salesforce Application Architect 김종태의 개인 이력 관리 포트폴리오 홈페이지입니다."
+  />
+  <meta property="og:title" content="김종태 | Salesforce CRM &amp; ERP 전문가" />
+  <meta
+    property="og:description"
+    content="Salesforce 21종 자격증 보유 · 26년+ CRM/ERP/E-HR 구축 PM 김종태의 온라인 이력서"
+  />
+  <meta property="og:type" content="website" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231e1e1f'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='28' fill='%23ffdb70'%3EJT%3C/text%3E%3C/svg%3E"
+  />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+  />
+  <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+<body>
+  <!-- 상단 유틸리티 바 (테마 전환 / PDF 저장) -->
+  <div class="top-utility">
+    <button type="button" id="btn-theme" class="util-btn" aria-label="테마 전환">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="4" />
+        <path d="M12 2v2" />
+        <path d="M12 20v2" />
+        <path d="m4.93 4.93 1.41 1.41" />
+        <path d="m17.66 17.66 1.41 1.41" />
+        <path d="M2 12h2" />
+        <path d="M20 12h2" />
+        <path d="m6.34 17.66-1.41 1.41" />
+        <path d="m19.07 4.93-1.41 1.41" />
+      </svg>
+      <span id="theme-label">라이트 모드</span>
+    </button>
+
+    <button type="button" id="btn-print" class="util-btn" aria-label="이력서 인쇄 또는 PDF 저장">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="6 9 6 2 18 2 18 9" />
+        <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" />
+        <rect width="12" height="8" x="6" y="14" />
+      </svg>
+      <span>PDF 저장 / 인쇄</span>
+    </button>
+  </div>
+
+  <!-- vCard 메인 레이아웃 -->
+  <div class="vcard-shell">
+    <!-- 좌측 프로필 사이드바 -->
+    <aside class="sidebar" id="sidebar" aria-label="기본 프로필">
+      <div class="sidebar-info">
+        <figure class="avatar-box">
+          <img id="profile-photo" src="./assets/images/profile.jpg" alt="김종태 프로필 사진" />
+        </figure>
+
+        <div class="info-content">
+          <h1 class="profile-name" id="profile-name">김종태</h1>
+          <span class="profile-en" id="profile-en">Jongtae Kim</span>
+          <p class="role-badge" id="profile-role">Salesforce CRM &amp; ERP 전문가</p>
+          <p class="affiliation-text" id="profile-affiliation"></p>
+        </div>
+
+        <button
+          type="button"
+          class="info-more-btn"
+          id="sidebar-toggle"
+          aria-expanded="false"
+          aria-controls="sidebar-more"
+        >
+          <span id="sidebar-toggle-label">연락처 보기</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m6 9 6 6 6-6" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="sidebar-more" id="sidebar-more">
+        <div class="separator"></div>
+
+        <div class="sidebar-stats" id="sidebar-stats" aria-label="핵심 경력 요약"></div>
+
+        <div class="separator"></div>
+
+        <ul class="contacts-list" id="sidebar-contacts" aria-label="공개 연락처"></ul>
+
+        <p class="sidebar-footer" id="profile-updated"></p>
+      </div>
+    </aside>
+
+    <!-- 우측 메인 컨텐츠 -->
+    <main class="main-content">
+      <!-- 탭 네비게이션 -->
+      <nav class="navbar" aria-label="주요 섹션 이동">
+        <ul class="navbar-list">
+          <li><button type="button" class="navbar-link active" data-nav="about" aria-current="page">소개</button></li>
+          <li><button type="button" class="navbar-link" data-nav="resume">이력</button></li>
+          <li><button type="button" class="navbar-link" data-nav="portfolio">프로젝트</button></li>
+          <li><button type="button" class="navbar-link" data-nav="certifications">자격증</button></li>
+          <li><button type="button" class="navbar-link" data-nav="contact">연락처</button></li>
+        </ul>
+      </nav>
+
+      <!-- 1. 소개 (About) -->
+      <article class="page-section active" id="page-about">
+        <header>
+          <h2 class="article-title">소개</h2>
+        </header>
+
+        <section class="about-text">
+          <p class="about-headline" id="about-headline"></p>
+          <div id="about-paragraphs"></div>
+        </section>
+
+        <section class="section-block">
+          <h3 class="section-subtitle">핵심 전문 영역</h3>
+          <div class="service-grid" id="services-grid"></div>
+        </section>
+
+        <section class="section-block">
+          <h3 class="section-subtitle">주요 활동 및 강점</h3>
+          <div class="highlights-grid" id="highlights-grid"></div>
+        </section>
+
+        <section class="section-block">
+          <h3 class="section-subtitle">주요 프로젝트 수행 고객사</h3>
+          <div class="clients-cloud" id="clients-cloud"></div>
+        </section>
+      </article>
+
+      <!-- 2. 이력 (Resume) -->
+      <article class="page-section" id="page-resume">
+        <header>
+          <h2 class="article-title">이력</h2>
+        </header>
+
+        <section>
+          <div class="timeline-header">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect width="20" height="14" x="2" y="7" rx="2" ry="2" />
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+              </svg>
+            </div>
+            <h3 class="section-subtitle" style="margin-bottom: 0;">경력 사항</h3>
+          </div>
+          <ol class="timeline-list" id="experience-timeline"></ol>
+        </section>
+
+        <section class="section-block">
+          <div class="timeline-header">
+            <div class="icon-box" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 10v6M2 10l10-5 10 5-10 5z" />
+                <path d="M6 12v5c3 3 9 3 12 0v-5" />
+              </svg>
+            </div>
+            <h3 class="section-subtitle" style="margin-bottom: 0;">학력</h3>
+          </div>
+          <ol class="timeline-list" id="education-timeline"></ol>
+        </section>
+
+        <section class="section-block">
+          <h3 class="section-subtitle">핵심 역량 및 기술 스택</h3>
+          <div class="skills-card">
+            <div class="skill-bars" id="skill-bars"></div>
+            <div class="skill-groups" id="skill-groups"></div>
+          </div>
+        </section>
+      </article>
+
+      <!-- 3. 프로젝트 (Portfolio) -->
+      <article class="page-section" id="page-portfolio">
+        <header>
+          <h2 class="article-title">프로젝트</h2>
+        </header>
+
+        <div class="filter-toolbar">
+          <div class="filter-list" id="project-filters" role="group" aria-label="프로젝트 분류 필터"></div>
+
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.3-4.3" />
+            </svg>
+            <input
+              type="search"
+              id="project-search"
+              class="search-input"
+              placeholder="고객사, 프로젝트, 기술 검색..."
+              aria-label="프로젝트 검색"
+            />
+          </div>
+        </div>
+
+        <p class="result-count" id="project-count"></p>
+        <div class="projects-grid" id="projects-grid"></div>
+      </article>
+
+      <!-- 4. 자격증 (Certifications) -->
+      <article class="page-section" id="page-certifications">
+        <header>
+          <h2 class="article-title">자격증</h2>
+        </header>
+
+        <div class="cert-banner">
+          <div>
+            <p class="cert-banner-title">Salesforce Certified Specialist &amp; Application Architect</p>
+            <p class="cert-banner-sub" id="cert-tagline"></p>
+          </div>
+          <div class="cert-count-pill" id="cert-total-pill">총 22종</div>
+        </div>
+
+        <div class="filter-list" id="cert-filters" role="group" aria-label="자격증 트랙 필터"></div>
+        <div class="cert-grid" id="cert-grid"></div>
+      </article>
+
+      <!-- 5. 연락처 (Contact) -->
+      <article class="page-section" id="page-contact">
+        <header>
+          <h2 class="article-title">연락처</h2>
+        </header>
+
+        <div class="contact-cards" id="contact-cards"></div>
+
+        <form class="contact-form" id="contact-form">
+          <h3 class="section-subtitle">이메일 문의 보내기</h3>
+          <div class="form-grid">
+            <div>
+              <label class="form-label" for="sender-name">성함</label>
+              <input type="text" id="sender-name" class="form-input" placeholder="홍길동" required />
+            </div>
+            <div>
+              <label class="form-label" for="sender-org">소속 / 회사명 (선택)</label>
+              <input type="text" id="sender-org" class="form-input" placeholder="회사 또는 기관명" />
+            </div>
+          </div>
+
+          <div style="margin-bottom: 14px;">
+            <label class="form-label" for="sender-subject">제목</label>
+            <input type="text" id="sender-subject" class="form-input" placeholder="프로젝트 협업 또는 컨설팅 문의" required />
+          </div>
+
+          <div>
+            <label class="form-label" for="sender-message">문의 내용</label>
+            <textarea
+              id="sender-message"
+              class="form-textarea"
+              placeholder="문의하실 내용을 입력해 주세요."
+              required
+            ></textarea>
+          </div>
+
+          <div class="form-footer">
+            <p class="form-note">버튼 클릭 시 기본 이메일 앱이 열리며 내용이 자동 입력됩니다.</p>
+            <button type="submit" class="btn-primary">이메일 작성 열기</button>
+          </div>
+        </form>
+      </article>
+    </main>
+  </div>
+
+  <!-- 프로젝트 상세 모달 -->
+  <div class="modal-overlay" id="project-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="modal-title">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" id="modal-close" aria-label="닫기">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18" />
+          <path d="m6 6 12 12" />
+        </svg>
+      </button>
+
+      <span class="project-cat" id="modal-cat"></span>
+      <h3 class="modal-title" id="modal-title"></h3>
+
+      <div class="modal-meta-grid">
+        <div>
+          <span class="modal-meta-label">참여 기간</span>
+          <span class="modal-meta-value" id="modal-period"></span>
+        </div>
+        <div>
+          <span class="modal-meta-label">고객사</span>
+          <span class="modal-meta-value" id="modal-client"></span>
+        </div>
+        <div>
+          <span class="modal-meta-label">담당 역할</span>
+          <span class="modal-meta-value" id="modal-role"></span>
+        </div>
+        <div>
+          <span class="modal-meta-label">소속 회사</span>
+          <span class="modal-meta-value" id="modal-company"></span>
+        </div>
+      </div>
+
+      <p class="modal-summary" id="modal-summary"></p>
+      <div class="project-tags" id="modal-tags"></div>
+    </div>
+  </div>
+
+  <!-- 토스트 알림 -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./assets/js/resume-data.js"></script>
+  <script src="./assets/js/script.js"></script>
+</body>
+</html>
