@@ -101,7 +101,7 @@ window.RESUME_DATA = {
   resume: {
     experience: [
       {
-        period: "2025.09 ~ 2025.10",
+        period: "2025.09 ~ 2026.10",
         company: "㈜SBT글로벌",
         position: "이사 (Executive Manager)",
         role: "E-HR / SAP / CRM 구축 PM",
