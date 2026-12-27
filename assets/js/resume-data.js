@@ -26,9 +26,8 @@ window.RESUME_DATA = {
     // 공개 연락처: 이메일 및 LinkedIn만 표시
     contacts: {
       email: "blackkjt@gmail.com",
-      // 본인의 실제 LinkedIn 프로필 URL로 수정해 주세요 (예: "https://www.linkedin.com/in/your-id/")
-      linkedin: "https://www.linkedin.com/in/",
-      linkedinLabel: "LinkedIn 프로필"
+      linkedin: "https://www.linkedin.com/in/blackkjt701006/",
+      linkedinLabel: "in/blackkjt701006"
     }
   },
 
