@@ -15,7 +15,7 @@ window.RESUME_DATA = {
     englishName: "Jongtae Kim",
     role: "Salesforce CRM & ERP 전문가",
     subRole: "Executive Manager · IT Project PM / Architect",
-    affiliation: "㈜SBT글로벌 이사 (재직 중)",
+    affiliation: "프리랜서",
     photo: "./assets/images/profile.jpg",
     updatedAt: "2026.12",
     stats: [
